@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Top Murree Perfumes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container">
+            <p>Free shipping on all orders over $100 | Use code: LUXURY10 for 10% off</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">Top <span>Murree</span> Perfumes</a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="#" class="nav-icon search-icon"><i class="fas fa-search"></i></a>
+                <a href="#" class="nav-icon wishlist-icon"><i class="far fa-heart"></i></a>
+                <a href="#" class="nav-icon cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+            
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Shop Banner -->
+        <section class="shop-banner">
+            <div class="container">
+                <h1>Our Collection</h1>
+                <p>Discover our exquisite range of premium fragrances</p>
+            </div>
+        </section>
+
+        <!-- Shop Content -->
+        <section class="shop-content section">
+            <div class="container">
+                <div class="shop-grid">
+                    <!-- Sidebar -->
+                    <div class="shop-sidebar">
+                        <div class="sidebar-widget">
+                            <h3 class="widget-title">Categories</h3>
+                            <ul class="category-list">
+                                <li><a href="#" class="active">All Perfumes <span>(12)</span></a></li>
+                                <li><a href="#">Men's Collection <span>(4)</span></a></li>
+                                <li><a href="#">Women's Collection <span>(5)</span></a></li>
+                                <li><a href="#">Unisex Fragrances <span>(3)</span></a></li>
+                                <li><a href="#">Gift Sets <span>(2)</span></a></li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-widget">
+                            <h3 class="widget-title">Filter by Price</h3>
+                            <div class="price-filter">
+                                <div class="price-slider">
+                                    <div class="slider-track"></div>
+                                    <input type="range" min="0" max="500" value="100" class="slider-min">
+                                    <input type="range" min="0" max="500" value="400" class="slider-max">
+                                </div>
+                                <div class="price-inputs">
+                                    <div class="price-input">
+                                        <label>Min</label>
+                                        <input type="number" value="100" min="0" max="500">
+                                    </div>
+                                    <div class="price-input">
+                                        <label>Max</label>
+                                        <input type="number" value="400" min="0" max="500">
+                                    </div>
+                                </div>
+                                <button class="btn btn-secondary filter-btn">Filter</button>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-widget">
+                            <h3 class="widget-title">Fragrance Notes</h3>
+                            <div class="checkbox-list">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" checked>
+                                    <span class="checkbox-label">Oud</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkbox-label">Amber</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkbox-label">Floral</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" checked>
+                                    <span class="checkbox-label">Woody</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkbox-label">Citrus</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkbox-label">Spicy</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkbox-label">Fresh</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-widget">
+                            <h3 class="widget-title">Size</h3>
+                            <div class="checkbox-list">
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkbox-label">30ml</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" checked>
+                                    <span class="checkbox-label">50ml</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkbox-label">100ml</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox">
+                                    <span class="checkbox-label">Travel Size</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Products -->
+                    <div class="shop-products">
+                        <div class="shop-header">
+                            <div class="shop-results">Showing 1-12 of 12 results</div>
+                            <div class="shop-sorting">
+                                <label for="sort">Sort by:</label>
+                                <select id="sort" class="sort-select">
+                                    <option value="default">Default sorting</option>
+                                    <option value="popularity">Sort by popularity</option>
+                                    <option value="rating">Sort by average rating</option>
+                                    <option value="date">Sort by latest</option>
+                                    <option value="price-low">Sort by price: low to high</option>
+                                    <option value="price-high">Sort by price: high to low</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="products-grid">
+                            <!-- Product 1 -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/product1.svg" alt="Royal Oud Perfume">
+                                    <div class="product-actions">
+                                        <a href="#" class="product-action add-to-wishlist" data-id="1" data-name="Royal Oud">
+                                            <i class="far fa-heart"></i>
+                                        </a>
+                                        <a href="#" class="product-action add-to-cart" data-id="1" data-name="Royal Oud" data-price="199" data-image="images/product1.svg">
+                                            <i class="fas fa-shopping-cart"></i>
+                                        </a>
+                                        <a href="#" class="product-action quick-view" data-id="1">
+                                            <i class="far fa-eye"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-category">Men's Collection</div>
+                                    <h3 class="product-title"><a href="product-details.html">Royal Oud</a></h3>
+                                    <div class="product-price">$199.00</div>
+                                </div>
+                            </div>
+
+                            <!-- Product 2 -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/product2.svg" alt="Mountain Breeze Perfume">
+                                    <div class="product-actions">
+                                        <a href="#" class="product-action add-to-wishlist" data-id="2" data-name="Mountain Breeze">
+                                            <i class="far fa-heart"></i>
+                                        </a>
+                                        <a href="#" class="product-action add-to-cart" data-id="2" data-name="Mountain Breeze" data-price="149" data-image="images/product2.svg">
+                                            <i class="fas fa-shopping-cart"></i>
+                                        </a>
+                                        <a href="#" class="product-action quick-view" data-id="2">
+                                            <i class="far fa-eye"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-category">Unisex Fragrances</div>
+                                    <h3 class="product-title"><a href="product-details.html">Mountain Breeze</a></h3>
+                                    <div class="product-price">$149.00</div>
+                                </div>
+                            </div>
+
+                            <!-- Product 3 -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/product3.svg" alt="Amber Nights Perfume">
+                                    <div class="product-actions">
+                                        <a href="#" class="product-action add-to-wishlist" data-id="3" data-name="Amber Nights">
+                                            <i class="far fa-heart"></i>
+                                        </a>
+                                        <a href="#" class="product-action add-to-cart" data-id="3" data-name="Amber Nights" data-price="179" data-image="images/product3.svg">
+                                            <i class="fas fa-shopping-cart"></i>
+                                        </a>
+                                        <a href="#" class="product-action quick-view" data-id="3">
+                                            <i class="far fa-eye"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-category">Men's Collection</div>
+                                    <h3 class="product-title"><a href="product-details.html">Amber Nights</a></h3>
+                                    <div class="product-price">$179.00</div>
+                                </div>
+                            </div>
+
+                            <!-- Product 4 -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/product4.svg" alt="Floral Essence Perfume">
+                                    <div class="product-actions">
+                                        <a href="#" class="product-action add-to-wishlist" data-id="4" data-name="Floral Essence">
+                                            <i class="far fa-heart"></i>
+                                        </a>
+                                        <a href="#" class="product-action add-to-cart" data-id="4" data-name="Floral Essence" data-price="159" data-image="images/product4.svg">
+                                            <i class="fas fa-shopping-cart"></i>
+                                        </a>
+                                        <a href="#" class="product-action quick-view" data-id="4">
+                                            <i class="far fa-eye"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-category">Women's Collection</div>
+                                    <h3 class="product-title"><a href="product-details.html">Floral Essence</a></h3>
+                                    <div class="product-price">$159.00</div>
+                                </div>
+                            </div>
+
+                            <!-- Product 5 -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/product1.svg" alt="Midnight Musk Perfume">
+                                    <div class="product-actions">
+                                        <a href="#" class="product-action add-to-wishlist" data-id="5" data-name="Midnight Musk">
+                                            <i class="far fa-heart"></i>
+                                        </a>
+                                        <a href="#" class="product-action add-to-cart" data-id="5" data-name="Midnight Musk" data-price="189" data-image="images/product1.svg">
+                                            <i class="fas fa-shopping-cart"></i>
+                                        </a>
+                                        <a href="#" class="product-action quick-view" data-id="5">
+                                            <i class="far fa-eye"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-category">Men's Collection</div>
+                                    <h3 class="product-title"><a href="product-details.html">Midnight Musk</a></h3>
+                                    <div class="product-price">$189.00</div>
+                                </div>
+                            </div>
+
+                            <!-- Product 6 -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/product4.svg" alt="Rose Garden Perfume">
+                                    <div class="product-actions">
+                                        <a href="#" class="product-action add-to-wishlist" data-id="6" data-name="Rose Garden">
+                                            <i class="far fa-heart"></i>
+                                        </a>
+                                        <a href="#" class="product-action add-to-cart" data-id="6" data-name="Rose Garden" data-price="139" data-image="images/product4.svg">
+                                            <i class="fas fa-shopping-cart"></i>
+                                        </a>
+                                        <a href="#" class="product-action quick-view" data-id="6">
+                                            <i class="far fa-eye"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-category">Women's Collection</div>
+                                    <h3 class="product-title"><a href="product-details.html">Rose Garden</a></h3>
+                                    <div class="product-price">$139.00</div>
+                                </div>
+                            </div>
+
+                            <!-- Product 7 -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/product2.svg" alt="Cedar Wood Perfume">
+                                    <div class="product-actions">
+                                        <a href="#" class="product-action add-to-wishlist" data-id="7" data-name="Cedar Wood">
+                                            <i class="far fa-heart"></i>
+                                        </a>
+                                        <a href="#" class="product-action add-to-cart" data-id="7" data-name="Cedar Wood" data-price="169" data-image="images/product2.svg">
+                                            <i class="fas fa-shopping-cart"></i>
+                                        </a>
+                                        <a href="#" class="product-action quick-view" data-id="7">
+                                            <i class="far fa-eye"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-category">Men's Collection</div>
+                                    <h3 class="product-title"><a href="product-details.html">Cedar Wood</a></h3>
+                                    <div class="product-price">$169.00</div>
+                                </div>
+                            </div>
+
+                            <!-- Product 8 -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="images/product3.svg" alt="Vanilla Dreams Perfume">
+                                    <div class="product-actions">
+                                        <a href="#" class="product-action add-to-wishlist" data-id="8" data-name="Vanilla Dreams">
+                                            <i class="far fa-heart"></i>
+                                        </a>
+                                        <a href="#" class="product-action add-to-cart" data-id="8" data-name="Vanilla Dreams" data-price="129" data-image="images/product3.svg">
+                                            <i class="fas fa-shopping-cart"></i>
+                                        </a>
+                                        <a href="#" class="product-action quick-view" data-id="8">
+                                            <i class="far fa-eye"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-category">Women's Collection</div>
+                                    <h3 class="product-title"><a href="product-details.html">Vanilla Dreams</a></h3>
+                                    <div class="product-price">$129.00</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pagination -->
+                        <div class="pagination">
+                            <a href="#" class="pagination-item active">1</a>
+                            <a href="#" class="pagination-item">2</a>
+                            <a href="#" class="pagination-item next">
+                                <i class="fas fa-chevron-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-about">
+                    <div class="footer-logo">Top <span>Murree</span> Perfumes</div>
+                    <p>Experience the essence of luxury with our premium collection of handcrafted perfumes, inspired by the serene beauty of Murree hills.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Customer Service</h3>
+                    <ul>
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Mall Road, Murree, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@topmurreeperfumes.com</li>
+                        <li><i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Top Murree Perfumes. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <div class="payment-method"><i class="fab fa-cc-visa"></i></div>
+                    <div class="payment-method"><i class="fab fa-cc-mastercard"></i></div>
+                    <div class="payment-method"><i class="fab fa-cc-paypal"></i></div>
+                    <div class="payment-method"><i class="fab fa-cc-amex"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="close-menu">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">My Account</a></li>
+            <li><a href="#">Wishlist</a></li>
+        </ul>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3 class="cart-title">Shopping Cart</h3>
+            <div class="close-cart">
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be dynamically added here -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+                <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="cart-total-amount">$0.00</span>
+            </div>
+            <a href="cart.html" class="checkout-btn">View Cart</a>
+        </div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

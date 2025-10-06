@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Top Murree Perfumes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container">
+            <p>Free shipping on all orders over $100 | Use code: LUXURY10 for 10% off</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">Top <span>Murree</span> Perfumes</a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="#" class="nav-icon search-icon"><i class="fas fa-search"></i></a>
+                <a href="#" class="nav-icon wishlist-icon"><i class="far fa-heart"></i></a>
+                <a href="#" class="nav-icon cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+            
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <div class="container">
+                <ul class="breadcrumb-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li>Shopping Cart</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Cart Section -->
+        <section class="cart-section section">
+            <div class="container">
+                <h1 class="page-title">Shopping Cart</h1>
+                
+                <div class="cart-content" id="cart-content">
+                    <!-- Empty Cart Message (will be hidden when cart has items) -->
+                    <div class="empty-cart-message" id="empty-cart-message">
+                        <div class="empty-cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h2>Your cart is empty</h2>
+                        <p>Looks like you haven't added any products to your cart yet.</p>
+                        <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+                    </div>
+                    
+                    <!-- Cart Items Table (will be shown when cart has items) -->
+                    <div class="cart-table-container" id="cart-table-container">
+                        <table class="cart-table">
+                            <thead>
+                                <tr>
+                                    <th class="product-remove"></th>
+                                    <th class="product-thumbnail"></th>
+                                    <th class="product-name">Product</th>
+                                    <th class="product-price">Price</th>
+                                    <th class="product-quantity">Quantity</th>
+                                    <th class="product-subtotal">Subtotal</th>
+                                </tr>
+                            </thead>
+                            <tbody id="cart-items">
+                                <!-- Cart items will be dynamically added here -->
+                            </tbody>
+                        </table>
+                        
+                        <div class="cart-actions">
+                            <div class="coupon">
+                                <input type="text" placeholder="Coupon code" class="coupon-input">
+                                <button class="btn btn-secondary apply-coupon-btn">Apply Coupon</button>
+                            </div>
+                            <button class="btn btn-outline update-cart-btn">Update Cart</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Cart Totals -->
+                    <div class="cart-totals" id="cart-totals">
+                        <h2>Cart Totals</h2>
+                        <table class="totals-table">
+                            <tbody>
+                                <tr>
+                                    <th>Subtotal</th>
+                                    <td id="cart-subtotal">$0.00</td>
+                                </tr>
+                                <tr>
+                                    <th>Shipping</th>
+                                    <td>
+                                        <div class="shipping-options">
+                                            <label class="radio-item">
+                                                <input type="radio" name="shipping" value="free" checked>
+                                                <span class="radio-label">Free Shipping</span>
+                                            </label>
+                                            <label class="radio-item">
+                                                <input type="radio" name="shipping" value="flat">
+                                                <span class="radio-label">Flat Rate: $10.00</span>
+                                            </label>
+                                            <label class="radio-item">
+                                                <input type="radio" name="shipping" value="express">
+                                                <span class="radio-label">Express Shipping: $25.00</span>
+                                            </label>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>Discount</th>
+                                    <td id="cart-discount">$0.00</td>
+                                </tr>
+                                <tr class="total-row">
+                                    <th>Total</th>
+                                    <td id="cart-total">$0.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <a href="checkout.html" class="btn btn-primary checkout-btn">Proceed to Checkout</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- You May Also Like Section -->
+        <section class="related-products section">
+            <div class="container">
+                <h2 class="section-title">You May Also Like</h2>
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product1.svg" alt="Royal Oud Perfume">
+                            <div class="product-actions">
+                                <a href="#" class="product-action add-to-wishlist" data-id="1" data-name="Royal Oud">
+                                    <i class="far fa-heart"></i>
+                                </a>
+                                <a href="#" class="product-action add-to-cart" data-id="1" data-name="Royal Oud" data-price="199" data-image="images/product1.svg">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </a>
+                                <a href="#" class="product-action quick-view" data-id="1">
+                                    <i class="far fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Men's Collection</div>
+                            <h3 class="product-title"><a href="product-details.html">Royal Oud</a></h3>
+                            <div class="product-price">$199.00</div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product2.svg" alt="Mountain Breeze Perfume">
+                            <div class="product-actions">
+                                <a href="#" class="product-action add-to-wishlist" data-id="2" data-name="Mountain Breeze">
+                                    <i class="far fa-heart"></i>
+                                </a>
+                                <a href="#" class="product-action add-to-cart" data-id="2" data-name="Mountain Breeze" data-price="149" data-image="images/product2.svg">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </a>
+                                <a href="#" class="product-action quick-view" data-id="2">
+                                    <i class="far fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Unisex Fragrances</div>
+                            <h3 class="product-title"><a href="product-details.html">Mountain Breeze</a></h3>
+                            <div class="product-price">$149.00</div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product3.svg" alt="Amber Nights Perfume">
+                            <div class="product-actions">
+                                <a href="#" class="product-action add-to-wishlist" data-id="3" data-name="Amber Nights">
+                                    <i class="far fa-heart"></i>
+                                </a>
+                                <a href="#" class="product-action add-to-cart" data-id="3" data-name="Amber Nights" data-price="179" data-image="images/product3.svg">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </a>
+                                <a href="#" class="product-action quick-view" data-id="3">
+                                    <i class="far fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Men's Collection</div>
+                            <h3 class="product-title"><a href="product-details.html">Amber Nights</a></h3>
+                            <div class="product-price">$179.00</div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product4.svg" alt="Floral Essence Perfume">
+                            <div class="product-actions">
+                                <a href="#" class="product-action add-to-wishlist" data-id="4" data-name="Floral Essence">
+                                    <i class="far fa-heart"></i>
+                                </a>
+                                <a href="#" class="product-action add-to-cart" data-id="4" data-name="Floral Essence" data-price="159" data-image="images/product4.svg">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </a>
+                                <a href="#" class="product-action quick-view" data-id="4">
+                                    <i class="far fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Women's Collection</div>
+                            <h3 class="product-title"><a href="product-details.html">Floral Essence</a></h3>
+                            <div class="product-price">$159.00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-about">
+                    <div class="footer-logo">Top <span>Murree</span> Perfumes</div>
+                    <p>Experience the essence of luxury with our premium collection of handcrafted perfumes, inspired by the serene beauty of Murree hills.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Customer Service</h3>
+                    <ul>
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Mall Road, Murree, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@topmurreeperfumes.com</li>
+                        <li><i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Top Murree Perfumes. All Rights Reserved.</p>
+                <div class="payment-methods">
+                    <div class="payment-method"><i class="fab fa-cc-visa"></i></div>
+                    <div class="payment-method"><i class="fab fa-cc-mastercard"></i></div>
+                    <div class="payment-method"><i class="fab fa-cc-paypal"></i></div>
+                    <div class="payment-method"><i class="fab fa-cc-amex"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="close-menu">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">My Account</a></li>
+            <li><a href="#">Wishlist</a></li>
+        </ul>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3 class="cart-title">Shopping Cart</h3>
+            <div class="close-cart">
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be dynamically added here -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+                <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="cart-total-amount">$0.00</span>
+            </div>
+            <a href="cart.html" class="checkout-btn">View Cart</a>
+        </div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <!-- Cart Template for JavaScript -->
+    <template id="cart-item-template">
+        <tr class="cart-item">
+            <td class="product-remove">
+                <a href="#" class="remove-item"><i class="fas fa-times"></i></a>
+            </td>
+            <td class="product-thumbnail">
+                <img src="" alt="Product Image">
+            </td>
+            <td class="product-name">
+                <a href="product-details.html"></a>
+            </td>
+            <td class="product-price"></td>
+            <td class="product-quantity">
+                <div class="quantity-selector">
+                    <button class="quantity-btn minus"><i class="fas fa-minus"></i></button>
+                    <input type="number" value="1" min="1" class="quantity-input">
+                    <button class="quantity-btn plus"><i class="fas fa-plus"></i></button>
+                </div>
+            </td>
+            <td class="product-subtotal"></td>
+        </tr>
+    </template>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Additional cart page specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            // Function to render cart items from localStorage
+            function renderCartItems() {
+                const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+                const cartItemsContainer = document.getElementById('cart-items');
+                const emptyCartMessage = document.getElementById('empty-cart-message');
+                const cartTableContainer = document.getElementById('cart-table-container');
+                const cartTotals = document.getElementById('cart-totals');
+                const template = document.getElementById('cart-item-template');
+                
+                // Clear existing items
+                cartItemsContainer.innerHTML = '';
+                
+                if (cartItems.length === 0) {
+                    // Show empty cart message
+                    emptyCartMessage.style.display = 'block';
+                    cartTableContainer.style.display = 'none';
+                    cartTotals.style.display = 'none';
+                    return;
+                }
+                
+                // Hide empty cart message and show cart table
+                emptyCartMessage.style.display = 'none';
+                cartTableContainer.style.display = 'block';
+                cartTotals.style.display = 'block';
+                
+                let subtotal = 0;
+                
+                // Add each cart item to the table
+                cartItems.forEach(item => {
+                    const clone = document.importNode(template.content, true);
+                    
+                    // Set item data
+                    const img = clone.querySelector('.product-thumbnail img');
+                    img.src = item.image;
+                    img.alt = item.name;
+                    
+                    const nameLink = clone.querySelector('.product-name a');
+                    nameLink.textContent = item.name;
+                    nameLink.href = `product-details.html?id=${item.id}`;
+                    
+                    clone.querySelector('.product-price').textContent = `$${item.price.toFixed(2)}`;
+                    
+                    const quantityInput = clone.querySelector('.quantity-input');
+                    quantityInput.value = item.quantity;
+                    quantityInput.dataset.id = item.id;
+                    
+                    const itemSubtotal = item.price * item.quantity;
+                    clone.querySelector('.product-subtotal').textContent = `$${itemSubtotal.toFixed(2)}`;
+                    
+                    // Add event listeners for quantity buttons
+                    const minusBtn = clone.querySelector('.minus');
+                    const plusBtn = clone.querySelector('.plus');
+                    
+                    minusBtn.addEventListener('click', function() {
+                        if (quantityInput.value > 1) {
+                            quantityInput.value--;
+                            updateCartItemQuantity(item.id, parseInt(quantityInput.value));
+                        }
+                    });
+                    
+                    plusBtn.addEventListener('click', function() {
+                        quantityInput.value++;
+                        updateCartItemQuantity(item.id, parseInt(quantityInput.value));
+                    });
+                    
+                    quantityInput.addEventListener('change', function() {
+                        if (this.value < 1) this.value = 1;
+                        updateCartItemQuantity(item.id, parseInt(this.value));
+                    });
+                    
+                    // Add event listener for remove button
+                    const removeBtn = clone.querySelector('.remove-item');
+                    removeBtn.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        removeCartItem(item.id);
+                    });
+                    
+                    cartItemsContainer.appendChild(clone);
+                    subtotal += itemSubtotal;
+                });
+                
+                // Update totals
+                document.getElementById('cart-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+                document.getElementById('cart-total').textContent = `$${subtotal.toFixed(2)}`;
+                
+                // Update cart count in header
+                updateCartCount();
+            }
+            
+            // Function to update cart item quantity
+            function updateCartItemQuantity(id, quantity) {
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                const itemIndex = cart.findIndex(item => item.id === id);
+                
+                if (itemIndex !== -1) {
+                    cart[itemIndex].quantity = quantity;
+                    localStorage.setItem('cart', JSON.stringify(cart));
+                    renderCartItems();
+                }
+            }
+            
+            // Function to remove cart item
+            function removeCartItem(id) {
+                let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                cart = cart.filter(item => item.id !== id);
+                localStorage.setItem('cart', JSON.stringify(cart));
+                renderCartItems();
+                
+                // Show notification
+                showNotification('Item removed from cart', 'success');
+            }
+            
+            // Update cart button event
+            const updateCartBtn = document.querySelector('.update-cart-btn');
+            if (updateCartBtn) {
+                updateCartBtn.addEventListener('click', function() {
+                    renderCartItems();
+                    showNotification('Cart updated', 'success');
+                });
+            }
+            
+            // Apply coupon button event
+            const applyCouponBtn = document.querySelector('.apply-coupon-btn');
+            if (applyCouponBtn) {
+                applyCouponBtn.addEventListener('click', function() {
+                    const couponInput = document.querySelector('.coupon-input');
+                    const couponCode = couponInput.value.trim();
+                    
+                    if (couponCode === 'LUXURY10') {
+                        // Apply 10% discount
+                        const subtotal = parseFloat(document.getElementById('cart-subtotal').textContent.replace('$', ''));
+                        const discount = subtotal * 0.1;
+                        document.getElementById('cart-discount').textContent = `-$${discount.toFixed(2)}`;
+                        document.getElementById('cart-total').textContent = `$${(subtotal - discount).toFixed(2)}`;
+                        showNotification('Coupon applied successfully!', 'success');
+                    } else {
+                        showNotification('Invalid coupon code', 'error');
+                    }
+                });
+            }
+            
+            // Shipping option change event
+            const shippingOptions = document.querySelectorAll('input[name="shipping"]');
+            shippingOptions.forEach(option => {
+                option.addEventListener('change', function() {
+                    const subtotal = parseFloat(document.getElementById('cart-subtotal').textContent.replace('$', ''));
+                    const discount = parseFloat(document.getElementById('cart-discount').textContent.replace('-$', '') || 0);
+                    let shippingCost = 0;
+                    
+                    if (this.value === 'flat') {
+                        shippingCost = 10;
+                    } else if (this.value === 'express') {
+                        shippingCost = 25;
+                    }
+                    
+                    document.getElementById('cart-total').textContent = `$${(subtotal - discount + shippingCost).toFixed(2)}`;
+                });
+            });
+            
+            // Initialize the cart page
+            renderCartItems();
+        });
+    </script>
+</body>
+</html>
